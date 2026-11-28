@@ -1,0 +1,34 @@
+{
+  "checkout|cart|low-contrast|main": {
+    "fingerprint": "checkout|cart|low-contrast|main",
+    "status": "accepted",
+    "severityOverride": null,
+    "note": "Confirmed on staging, ticket raised",
+    "reviewer": "Priya (UX lead)",
+    "decidedAt": "2026-11-27T15:34:25.631Z"
+  },
+  "checkout|details|missing-accessible-name|header": {
+    "fingerprint": "checkout|details|missing-accessible-name|header",
+    "status": "rejected",
+    "severityOverride": null,
+    "note": "",
+    "reviewer": "UX lead",
+    "decidedAt": "2026-11-27T16:49:38.724Z"
+  },
+  "checkout|details|missing-accessible-name|form": {
+    "fingerprint": "checkout|details|missing-accessible-name|form",
+    "status": "accepted",
+    "severityOverride": null,
+    "note": "",
+    "reviewer": "UX lead",
+    "decidedAt": "2026-11-27T16:49:45.465Z"
+  },
+  "checkout|payment|missing-accessible-name|form": {
+    "fingerprint": "checkout|payment|missing-accessible-name|form",
+    "status": "accepted",
+    "severityOverride": null,
+    "note": "",
+    "reviewer": "UX lead",
+    "decidedAt": "2026-11-27T16:49:54.783Z"
+  }
+}
