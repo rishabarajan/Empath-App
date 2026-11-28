@@ -1,0 +1,4837 @@
+{
+  "id": "v1__signup__chen",
+  "createdAt": "2026-11-27T23:33:38.309Z",
+  "personaId": "chen",
+  "journeyId": "signup",
+  "appVersion": "v1",
+  "outcome": "completed",
+  "abandonedAtStep": null,
+  "abandonedAtStage": null,
+  "steps": [
+    {
+      "n": 1,
+      "stageId": "form",
+      "snapshot": {
+        "url": "http://localhost:3000/demo/v1/signup",
+        "path": "/demo/v1/signup",
+        "title": "Empath — AI Persona-Based UX Testing Agent",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "elements": [
+          {
+            "index": 0,
+            "selector": "div:nth-of-type(2) > header > div > a",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lumen & Co",
+            "text": "Lumen & Co",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 91,
+              "y": 23,
+              "width": 112,
+              "height": 32
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 20.3,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 1,
+            "selector": "header > div > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Shop",
+            "text": "Shop",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 230,
+              "y": 27,
+              "width": 39,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 2,
+            "selector": "header > div > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lighting",
+            "text": "Lighting",
+            "href": "/demo/v1/category/lighting",
+            "region": "header",
+            "bbox": {
+              "x": 291,
+              "y": 27,
+              "width": 60,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 3,
+            "selector": "header > div > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Textiles",
+            "text": "Textiles",
+            "href": "/demo/v1/category/textiles",
+            "region": "header",
+            "bbox": {
+              "x": 373,
+              "y": 27,
+              "width": 57,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 4,
+            "selector": "header > div > nav > a:nth-of-type(4)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Tableware",
+            "text": "Tableware",
+            "href": "/demo/v1/category/tableware",
+            "region": "header",
+            "bbox": {
+              "x": 453,
+              "y": 27,
+              "width": 77,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 5,
+            "selector": "header > div > nav > a:nth-of-type(5)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Help",
+            "text": "Help",
+            "href": "/demo/v1/help",
+            "region": "header",
+            "bbox": {
+              "x": 552,
+              "y": 27,
+              "width": 34,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 6,
+            "selector": "header > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/search",
+            "region": "header",
+            "bbox": {
+              "x": 1050,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 7,
+            "selector": "header > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/login",
+            "region": "header",
+            "bbox": {
+              "x": 1099,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 8,
+            "selector": "header > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/cart",
+            "region": "header",
+            "bbox": {
+              "x": 1149,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 9,
+            "selector": "#email",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 217,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Email address",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 10,
+            "selector": "#password",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 284,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Password",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 11,
+            "selector": "main > div > form > button",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Submit",
+            "text": "Submit",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 352,
+              "width": 100,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(163, 163, 163)",
+            "bgColor": "rgb(212, 212, 212)",
+            "contrastRatio": 1.7,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 12,
+            "selector": "footer > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/help",
+            "region": "footer",
+            "bbox": {
+              "x": 91,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 13,
+            "selector": "footer > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/shipping-returns",
+            "region": "footer",
+            "bbox": {
+              "x": 212,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 14,
+            "selector": "footer > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/about",
+            "region": "footer",
+            "bbox": {
+              "x": 333,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          }
+        ],
+        "textStats": {
+          "wordCount": 34,
+          "sentenceCount": 3,
+          "fleschKincaidGrade": 7.9,
+          "avgWordLength": 5.1,
+          "hardWords": [
+            "lighting",
+            "textiles",
+            "tableware",
+            "account",
+            "provision",
+            "credentials",
+            "initialise",
+            "submit",
+            "storefront"
+          ],
+          "jargonTerms": [
+            "provision",
+            "credentials",
+            "submit"
+          ]
+        },
+        "interactiveCount": 15,
+        "axeViolations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "wcagTags": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "nodes": [
+              {
+                "target": ".inline-flex",
+                "html": "<button type=\"submit\" class=\"inline-flex items-center justify-center rounded-lg font-medium transition bg-[#d4d4d4] text-[#a3a3a3] border border-[#cbcbcb] h-11 px-5 text-sm \">Submit</button>"
+              },
+              {
+                "target": ".mt-6",
+                "html": "<p class=\"mt-6 text-xs text-[#a8a29e]\">Lumen &amp; Co — demo storefront under test (<!-- -->v1<!-- -->). Not a real shop.</p>"
+              }
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "wcagTags": [
+              "wcag2a",
+              "wcag244",
+              "wcag412"
+            ],
+            "nodes": [
+              {
+                "target": "a[href$=\"search\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/search\">"
+              },
+              {
+                "target": "a[href$=\"login\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/login\">"
+              },
+              {
+                "target": "a[href$=\"cart\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/cart\">"
+              }
+            ]
+          }
+        ],
+        "focusOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "focusTrapDetected": false,
+        "invisibleFocusIndices": [],
+        "headingOutline": [
+          {
+            "level": 1,
+            "text": "Create an account"
+          }
+        ],
+        "hasErrorText": false,
+        "hasErrorSummary": false,
+        "errorTexts": [],
+        "duplicateLabelTargets": []
+      },
+      "action": {
+        "type": "type",
+        "elementIndex": 9,
+        "targetLabel": "Email address",
+        "value": "test.user@example.com",
+        "rationale": "Field \"Email address\" is empty and required to progress."
+      },
+      "timing": {
+        "readMs": 13071,
+        "decideMs": 1232,
+        "actMs": 591,
+        "totalMs": 25322,
+        "fittsBits": 2.38,
+        "hickBits": 4,
+        "travelPx": 122,
+        "targetWidthPx": 50,
+        "effectiveWidthPx": 47
+      },
+      "cognition": {
+        "load": 16.4,
+        "capacity": 8,
+        "overloadBy": 8.4,
+        "confused": true,
+        "consecutiveConfusion": 1,
+        "patienceBefore": 158000,
+        "patienceAfter": 127614,
+        "patiencePct": 81,
+        "loadBreakdown": {
+          "elements": 3.9,
+          "textDensity": 0.6,
+          "readingGrade": 0,
+          "novelTerms": 3.6,
+          "branches": 6.2
+        }
+      },
+      "frictionEvents": [
+        {
+          "rule": "low-contrast",
+          "category": "accessibility",
+          "message": "\"Submit\" renders at 1.7:1 against its background. Chen Wei perceives roughly 1.70:1.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": 1.7,
+          "threshold": 4.5,
+          "unit": ":1",
+          "wcag": {
+            "criterion": "1.4.3 Contrast (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.95,
+          "fixEffort": 0.1,
+          "fix": "Darken the foreground or lighten the background until the ratio is at least 4.5:1. A body-size control at 1.7:1 is unreadable for low-vision users and in bright light."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 6,
+          "selector": "header > div > div > a:nth-of-type(1)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 7,
+          "selector": "header > div > div > a:nth-of-type(2)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 8,
+          "selector": "header > div > div > a:nth-of-type(3)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Email address\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"email\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Password\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"password\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 1,
+          "selector": "header > div > nav > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Lighting\" is 60×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 2,
+          "selector": "header > div > nav > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Textiles\" is 57×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 3,
+          "selector": "header > div > nav > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Tableware\" is 77×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 4,
+          "selector": "header > div > nav > a:nth-of-type(4)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Help\" is 34×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 5,
+          "selector": "header > div > nav > a:nth-of-type(5)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "jargon-above-level",
+          "category": "content",
+          "message": "Copy uses 3 specialist term(s): provision, credentials, submit.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": "provision, credentials, submit",
+          "threshold": "plain language",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.6,
+          "fixEffort": 0.1,
+          "fix": "Replace with everyday words — \"remit\" becomes \"pay\", \"provision\" becomes \"add\". Financial jargon makes people stop and verify they are not being charged twice."
+        },
+        {
+          "rule": "vocabulary-above-cefr",
+          "category": "content",
+          "message": "9 words sit above B1: lighting, textiles, tableware, account, provision.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": 9,
+          "threshold": 4,
+          "unit": "words",
+          "wcag": null,
+          "weight": 0.5,
+          "fixEffort": 0.2,
+          "fix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment."
+        },
+        {
+          "rule": "unmarked-required",
+          "category": "friction",
+          "message": "2 required field(s) carry no visible required indicator.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": 2,
+          "threshold": 0,
+          "unit": "fields",
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.58,
+          "fixEffort": 0.08,
+          "fix": "Mark required fields in the label and state the rule before submission, not after it fails."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Submit\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": "Submit",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Create my account\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        }
+      ],
+      "thought": "Filling in \"Email address\". This link is just an icon with no label. I am guessing at what it does. This screen is carrying 16.4 units of load against the 8 I can hold — 8.4 over. 25.3s spent; 81% patience left.",
+      "feeling": "confused",
+      "confidence": 0.05
+    },
+    {
+      "n": 2,
+      "stageId": "form",
+      "snapshot": {
+        "url": "http://localhost:3000/demo/v1/signup",
+        "path": "/demo/v1/signup",
+        "title": "Empath — AI Persona-Based UX Testing Agent",
+        "screenshot": "/runs/v1__signup__chen/screens/step-2.png",
+        "elements": [
+          {
+            "index": 0,
+            "selector": "div:nth-of-type(2) > header > div > a",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lumen & Co",
+            "text": "Lumen & Co",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 91,
+              "y": 23,
+              "width": 112,
+              "height": 32
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 20.3,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 1,
+            "selector": "header > div > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Shop",
+            "text": "Shop",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 230,
+              "y": 27,
+              "width": 39,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 2,
+            "selector": "header > div > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lighting",
+            "text": "Lighting",
+            "href": "/demo/v1/category/lighting",
+            "region": "header",
+            "bbox": {
+              "x": 291,
+              "y": 27,
+              "width": 60,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 3,
+            "selector": "header > div > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Textiles",
+            "text": "Textiles",
+            "href": "/demo/v1/category/textiles",
+            "region": "header",
+            "bbox": {
+              "x": 373,
+              "y": 27,
+              "width": 57,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 4,
+            "selector": "header > div > nav > a:nth-of-type(4)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Tableware",
+            "text": "Tableware",
+            "href": "/demo/v1/category/tableware",
+            "region": "header",
+            "bbox": {
+              "x": 453,
+              "y": 27,
+              "width": 77,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 5,
+            "selector": "header > div > nav > a:nth-of-type(5)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Help",
+            "text": "Help",
+            "href": "/demo/v1/help",
+            "region": "header",
+            "bbox": {
+              "x": 552,
+              "y": 27,
+              "width": 34,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 6,
+            "selector": "header > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/search",
+            "region": "header",
+            "bbox": {
+              "x": 1050,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 7,
+            "selector": "header > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/login",
+            "region": "header",
+            "bbox": {
+              "x": 1099,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 8,
+            "selector": "header > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/cart",
+            "region": "header",
+            "bbox": {
+              "x": 1149,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 9,
+            "selector": "#email",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 217,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Email address",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 10,
+            "selector": "#password",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 284,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Password",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 11,
+            "selector": "main > div > form > button",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Submit",
+            "text": "Submit",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 352,
+              "width": 100,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(163, 163, 163)",
+            "bgColor": "rgb(212, 212, 212)",
+            "contrastRatio": 1.7,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 12,
+            "selector": "footer > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/help",
+            "region": "footer",
+            "bbox": {
+              "x": 91,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 13,
+            "selector": "footer > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/shipping-returns",
+            "region": "footer",
+            "bbox": {
+              "x": 212,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 14,
+            "selector": "footer > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/about",
+            "region": "footer",
+            "bbox": {
+              "x": 333,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          }
+        ],
+        "textStats": {
+          "wordCount": 34,
+          "sentenceCount": 3,
+          "fleschKincaidGrade": 7.9,
+          "avgWordLength": 5.1,
+          "hardWords": [
+            "lighting",
+            "textiles",
+            "tableware",
+            "account",
+            "provision",
+            "credentials",
+            "initialise",
+            "submit",
+            "storefront"
+          ],
+          "jargonTerms": [
+            "provision",
+            "credentials",
+            "submit"
+          ]
+        },
+        "interactiveCount": 15,
+        "axeViolations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "wcagTags": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "nodes": [
+              {
+                "target": ".inline-flex",
+                "html": "<button type=\"submit\" class=\"inline-flex items-center justify-center rounded-lg font-medium transition bg-[#d4d4d4] text-[#a3a3a3] border border-[#cbcbcb] h-11 px-5 text-sm \">Submit</button>"
+              },
+              {
+                "target": ".mt-6",
+                "html": "<p class=\"mt-6 text-xs text-[#a8a29e]\">Lumen &amp; Co — demo storefront under test (<!-- -->v1<!-- -->). Not a real shop.</p>"
+              }
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "wcagTags": [
+              "wcag2a",
+              "wcag244",
+              "wcag412"
+            ],
+            "nodes": [
+              {
+                "target": "a[href$=\"search\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/search\">"
+              },
+              {
+                "target": "a[href$=\"login\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/login\">"
+              },
+              {
+                "target": "a[href$=\"cart\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/cart\">"
+              }
+            ]
+          }
+        ],
+        "focusOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "focusTrapDetected": false,
+        "invisibleFocusIndices": [],
+        "headingOutline": [
+          {
+            "level": 1,
+            "text": "Create an account"
+          }
+        ],
+        "hasErrorText": false,
+        "hasErrorSummary": false,
+        "errorTexts": [],
+        "duplicateLabelTargets": []
+      },
+      "action": {
+        "type": "type",
+        "elementIndex": 10,
+        "targetLabel": "Password",
+        "value": "correcthorsebattery",
+        "rationale": "Field \"Password\" is empty and required to progress."
+      },
+      "timing": {
+        "readMs": 2353,
+        "decideMs": 1232,
+        "actMs": 442,
+        "totalMs": 14455,
+        "fittsBits": 1.52,
+        "hickBits": 4,
+        "travelPx": 67,
+        "targetWidthPx": 50,
+        "effectiveWidthPx": 47
+      },
+      "cognition": {
+        "load": 16.4,
+        "capacity": 8,
+        "overloadBy": 8.4,
+        "confused": true,
+        "consecutiveConfusion": 1,
+        "patienceBefore": 127614,
+        "patienceAfter": 110268,
+        "patiencePct": 70,
+        "loadBreakdown": {
+          "elements": 3.9,
+          "textDensity": 0.6,
+          "readingGrade": 0,
+          "novelTerms": 3.6,
+          "branches": 6.2
+        }
+      },
+      "frictionEvents": [
+        {
+          "rule": "low-contrast",
+          "category": "accessibility",
+          "message": "\"Submit\" renders at 1.7:1 against its background. Chen Wei perceives roughly 1.70:1.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": 1.7,
+          "threshold": 4.5,
+          "unit": ":1",
+          "wcag": {
+            "criterion": "1.4.3 Contrast (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.95,
+          "fixEffort": 0.1,
+          "fix": "Darken the foreground or lighten the background until the ratio is at least 4.5:1. A body-size control at 1.7:1 is unreadable for low-vision users and in bright light."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 6,
+          "selector": "header > div > div > a:nth-of-type(1)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 7,
+          "selector": "header > div > div > a:nth-of-type(2)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 8,
+          "selector": "header > div > div > a:nth-of-type(3)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Email address\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"email\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Password\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"password\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 1,
+          "selector": "header > div > nav > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Lighting\" is 60×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 2,
+          "selector": "header > div > nav > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Textiles\" is 57×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 3,
+          "selector": "header > div > nav > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Tableware\" is 77×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 4,
+          "selector": "header > div > nav > a:nth-of-type(4)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Help\" is 34×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 5,
+          "selector": "header > div > nav > a:nth-of-type(5)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "jargon-above-level",
+          "category": "content",
+          "message": "Copy uses 3 specialist term(s): provision, credentials, submit.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": "provision, credentials, submit",
+          "threshold": "plain language",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.6,
+          "fixEffort": 0.1,
+          "fix": "Replace with everyday words — \"remit\" becomes \"pay\", \"provision\" becomes \"add\". Financial jargon makes people stop and verify they are not being charged twice."
+        },
+        {
+          "rule": "vocabulary-above-cefr",
+          "category": "content",
+          "message": "9 words sit above B1: lighting, textiles, tableware, account, provision.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": 9,
+          "threshold": 4,
+          "unit": "words",
+          "wcag": null,
+          "weight": 0.5,
+          "fixEffort": 0.2,
+          "fix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment."
+        },
+        {
+          "rule": "unmarked-required",
+          "category": "friction",
+          "message": "2 required field(s) carry no visible required indicator.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": 2,
+          "threshold": 0,
+          "unit": "fields",
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.58,
+          "fixEffort": 0.08,
+          "fix": "Mark required fields in the label and state the rule before submission, not after it fails."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Submit\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": "Submit",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Create my account\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        }
+      ],
+      "thought": "Filling in \"Password\". This link is just an icon with no label. I am guessing at what it does. This screen is carrying 16.4 units of load against the 8 I can hold — 8.4 over. 14.5s spent; 70% patience left.",
+      "feeling": "confused",
+      "confidence": 0.05
+    },
+    {
+      "n": 3,
+      "stageId": "form",
+      "snapshot": {
+        "url": "http://localhost:3000/demo/v1/signup",
+        "path": "/demo/v1/signup",
+        "title": "Empath — AI Persona-Based UX Testing Agent",
+        "screenshot": "/runs/v1__signup__chen/screens/step-3.png",
+        "elements": [
+          {
+            "index": 0,
+            "selector": "div:nth-of-type(2) > header > div > a",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lumen & Co",
+            "text": "Lumen & Co",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 91,
+              "y": 23,
+              "width": 112,
+              "height": 32
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 20.3,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 1,
+            "selector": "header > div > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Shop",
+            "text": "Shop",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 230,
+              "y": 27,
+              "width": 39,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 2,
+            "selector": "header > div > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lighting",
+            "text": "Lighting",
+            "href": "/demo/v1/category/lighting",
+            "region": "header",
+            "bbox": {
+              "x": 291,
+              "y": 27,
+              "width": 60,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 3,
+            "selector": "header > div > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Textiles",
+            "text": "Textiles",
+            "href": "/demo/v1/category/textiles",
+            "region": "header",
+            "bbox": {
+              "x": 373,
+              "y": 27,
+              "width": 57,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 4,
+            "selector": "header > div > nav > a:nth-of-type(4)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Tableware",
+            "text": "Tableware",
+            "href": "/demo/v1/category/tableware",
+            "region": "header",
+            "bbox": {
+              "x": 453,
+              "y": 27,
+              "width": 77,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 5,
+            "selector": "header > div > nav > a:nth-of-type(5)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Help",
+            "text": "Help",
+            "href": "/demo/v1/help",
+            "region": "header",
+            "bbox": {
+              "x": 552,
+              "y": 27,
+              "width": 34,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 6,
+            "selector": "header > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/search",
+            "region": "header",
+            "bbox": {
+              "x": 1050,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 7,
+            "selector": "header > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/login",
+            "region": "header",
+            "bbox": {
+              "x": 1099,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 8,
+            "selector": "header > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/cart",
+            "region": "header",
+            "bbox": {
+              "x": 1149,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 9,
+            "selector": "#email",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 217,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Email address",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 10,
+            "selector": "#password",
+            "tag": "input",
+            "role": "textbox",
+            "accessibleName": "",
+            "text": "",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 284,
+              "width": 504,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": false,
+            "placeholder": "Password",
+            "required": true,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 11,
+            "selector": "main > div > form > button",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Submit",
+            "text": "Submit",
+            "href": null,
+            "region": "form",
+            "bbox": {
+              "x": 388,
+              "y": 352,
+              "width": 100,
+              "height": 50
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(163, 163, 163)",
+            "bgColor": "rgb(212, 212, 212)",
+            "contrastRatio": 1.7,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 12,
+            "selector": "footer > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/help",
+            "region": "footer",
+            "bbox": {
+              "x": 91,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 13,
+            "selector": "footer > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/shipping-returns",
+            "region": "footer",
+            "bbox": {
+              "x": 212,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 14,
+            "selector": "footer > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/about",
+            "region": "footer",
+            "bbox": {
+              "x": 333,
+              "y": 483,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          }
+        ],
+        "textStats": {
+          "wordCount": 34,
+          "sentenceCount": 3,
+          "fleschKincaidGrade": 7.9,
+          "avgWordLength": 5.1,
+          "hardWords": [
+            "lighting",
+            "textiles",
+            "tableware",
+            "account",
+            "provision",
+            "credentials",
+            "initialise",
+            "submit",
+            "storefront"
+          ],
+          "jargonTerms": [
+            "provision",
+            "credentials",
+            "submit"
+          ]
+        },
+        "interactiveCount": 15,
+        "axeViolations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "wcagTags": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "nodes": [
+              {
+                "target": ".inline-flex",
+                "html": "<button type=\"submit\" class=\"inline-flex items-center justify-center rounded-lg font-medium transition bg-[#d4d4d4] text-[#a3a3a3] border border-[#cbcbcb] h-11 px-5 text-sm \">Submit</button>"
+              },
+              {
+                "target": ".mt-6",
+                "html": "<p class=\"mt-6 text-xs text-[#a8a29e]\">Lumen &amp; Co — demo storefront under test (<!-- -->v1<!-- -->). Not a real shop.</p>"
+              }
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "wcagTags": [
+              "wcag2a",
+              "wcag244",
+              "wcag412"
+            ],
+            "nodes": [
+              {
+                "target": "a[href$=\"search\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/search\">"
+              },
+              {
+                "target": "a[href$=\"login\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/login\">"
+              },
+              {
+                "target": "a[href$=\"cart\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/cart\">"
+              }
+            ]
+          }
+        ],
+        "focusOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "focusTrapDetected": false,
+        "invisibleFocusIndices": [],
+        "headingOutline": [
+          {
+            "level": 1,
+            "text": "Create an account"
+          }
+        ],
+        "hasErrorText": false,
+        "hasErrorSummary": false,
+        "errorTexts": [],
+        "duplicateLabelTargets": []
+      },
+      "action": {
+        "type": "click",
+        "elementIndex": 11,
+        "targetLabel": "Submit",
+        "rationale": "\"Submit\" is the strongest forward action towards: Reach the welcome screen with an account created."
+      },
+      "timing": {
+        "readMs": 2353,
+        "decideMs": 1232,
+        "actMs": 729,
+        "totalMs": 14742,
+        "fittsBits": 3.19,
+        "hickBits": 4,
+        "travelPx": 213,
+        "targetWidthPx": 50,
+        "effectiveWidthPx": 47
+      },
+      "cognition": {
+        "load": 16.4,
+        "capacity": 8,
+        "overloadBy": 8.4,
+        "confused": true,
+        "consecutiveConfusion": 1,
+        "patienceBefore": 110268,
+        "patienceAfter": 92578,
+        "patiencePct": 59,
+        "loadBreakdown": {
+          "elements": 3.9,
+          "textDensity": 0.6,
+          "readingGrade": 0,
+          "novelTerms": 3.6,
+          "branches": 6.2
+        }
+      },
+      "frictionEvents": [
+        {
+          "rule": "low-contrast",
+          "category": "accessibility",
+          "message": "\"Submit\" renders at 1.7:1 against its background. Chen Wei perceives roughly 1.70:1.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": 1.7,
+          "threshold": 4.5,
+          "unit": ":1",
+          "wcag": {
+            "criterion": "1.4.3 Contrast (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.95,
+          "fixEffort": 0.1,
+          "fix": "Darken the foreground or lighten the background until the ratio is at least 4.5:1. A body-size control at 1.7:1 is unreadable for low-vision users and in bright light."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 6,
+          "selector": "header > div > div > a:nth-of-type(1)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 7,
+          "selector": "header > div > div > a:nth-of-type(2)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 8,
+          "selector": "header > div > div > a:nth-of-type(3)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A textbox has no accessible name. A screen reader announces only \"textbox\".",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Email address\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"email\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "placeholder-as-label",
+          "category": "accessibility",
+          "message": "\"Password\" is a placeholder, not a label. It disappears the moment typing starts.",
+          "elementIndex": 10,
+          "selector": "#password",
+          "measured": "placeholder only",
+          "threshold": "persistent <label>",
+          "unit": null,
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.72,
+          "fixEffort": 0.15,
+          "fix": "Add a visible <label for=\"password\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 1,
+          "selector": "header > div > nav > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Lighting\" is 60×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 2,
+          "selector": "header > div > nav > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Textiles\" is 57×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 3,
+          "selector": "header > div > nav > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Tableware\" is 77×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 4,
+          "selector": "header > div > nav > a:nth-of-type(4)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Help\" is 34×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 5,
+          "selector": "header > div > nav > a:nth-of-type(5)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "jargon-above-level",
+          "category": "content",
+          "message": "Copy uses 3 specialist term(s): provision, credentials, submit.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": "provision, credentials, submit",
+          "threshold": "plain language",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.6,
+          "fixEffort": 0.1,
+          "fix": "Replace with everyday words — \"remit\" becomes \"pay\", \"provision\" becomes \"add\". Financial jargon makes people stop and verify they are not being charged twice."
+        },
+        {
+          "rule": "vocabulary-above-cefr",
+          "category": "content",
+          "message": "9 words sit above B1: lighting, textiles, tableware, account, provision.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": 9,
+          "threshold": 4,
+          "unit": "words",
+          "wcag": null,
+          "weight": 0.5,
+          "fixEffort": 0.2,
+          "fix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment."
+        },
+        {
+          "rule": "unmarked-required",
+          "category": "friction",
+          "message": "2 required field(s) carry no visible required indicator.",
+          "elementIndex": 9,
+          "selector": "#email",
+          "measured": 2,
+          "threshold": 0,
+          "unit": "fields",
+          "wcag": {
+            "criterion": "3.3.2 Labels or Instructions",
+            "level": "A"
+          },
+          "weight": 0.58,
+          "fixEffort": 0.08,
+          "fix": "Mark required fields in the label and state the rule before submission, not after it fails."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Submit\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 11,
+          "selector": "main > div > form > button",
+          "measured": "Submit",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Create my account\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 13,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 14,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        }
+      ],
+      "thought": "Going for \"Submit\". This link is just an icon with no label. I am guessing at what it does. This screen is carrying 16.4 units of load against the 8 I can hold — 8.4 over. 14.7s spent; 59% patience left.",
+      "feeling": "confused",
+      "confidence": 0.05
+    },
+    {
+      "n": 4,
+      "stageId": "welcome",
+      "snapshot": {
+        "url": "http://localhost:3000/demo/v1/welcome",
+        "path": "/demo/v1/welcome",
+        "title": "Empath — AI Persona-Based UX Testing Agent",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "elements": [
+          {
+            "index": 0,
+            "selector": "div:nth-of-type(2) > header > div > a",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lumen & Co",
+            "text": "Lumen & Co",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 91,
+              "y": 23,
+              "width": 112,
+              "height": 32
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 20.3,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 17.49,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 1,
+            "selector": "header > div > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Shop",
+            "text": "Shop",
+            "href": "/demo/v1",
+            "region": "header",
+            "bbox": {
+              "x": 230,
+              "y": 27,
+              "width": 39,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 2,
+            "selector": "header > div > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Lighting",
+            "text": "Lighting",
+            "href": "/demo/v1/category/lighting",
+            "region": "header",
+            "bbox": {
+              "x": 291,
+              "y": 27,
+              "width": 60,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 3,
+            "selector": "header > div > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Textiles",
+            "text": "Textiles",
+            "href": "/demo/v1/category/textiles",
+            "region": "header",
+            "bbox": {
+              "x": 373,
+              "y": 27,
+              "width": 57,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 4,
+            "selector": "header > div > nav > a:nth-of-type(4)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Tableware",
+            "text": "Tableware",
+            "href": "/demo/v1/category/tableware",
+            "region": "header",
+            "bbox": {
+              "x": 453,
+              "y": 27,
+              "width": 77,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 5,
+            "selector": "header > div > nav > a:nth-of-type(5)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Help",
+            "text": "Help",
+            "href": "/demo/v1/help",
+            "region": "header",
+            "bbox": {
+              "x": 552,
+              "y": 27,
+              "width": 34,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 6,
+            "selector": "header > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/search",
+            "region": "header",
+            "bbox": {
+              "x": 1050,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 7,
+            "selector": "header > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/login",
+            "region": "header",
+            "bbox": {
+              "x": 1099,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 8,
+            "selector": "header > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "",
+            "text": "",
+            "href": "/demo/v1/cart",
+            "region": "header",
+            "bbox": {
+              "x": 1149,
+              "y": 18,
+              "width": 41,
+              "height": 41
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 18,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(255, 255, 255)",
+            "contrastRatio": 7.63,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 9,
+            "selector": "main > div > p:nth-of-type(2) > a",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Start shopping",
+            "text": "Start shopping",
+            "href": "/demo/v1",
+            "region": "main",
+            "bbox": {
+              "x": 585,
+              "y": 303,
+              "width": 109,
+              "height": 19
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(28, 25, 23)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 16.62,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 10,
+            "selector": "footer > div > div > a:nth-of-type(1)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/help",
+            "region": "footer",
+            "bbox": {
+              "x": 91,
+              "y": 407,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 11,
+            "selector": "footer > div > div > a:nth-of-type(2)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/shipping-returns",
+            "region": "footer",
+            "bbox": {
+              "x": 212,
+              "y": 407,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          },
+          {
+            "index": 12,
+            "selector": "footer > div > div > a:nth-of-type(3)",
+            "tag": "a",
+            "role": "link",
+            "accessibleName": "Learn more",
+            "text": "Learn more",
+            "href": "/demo/v1/about",
+            "region": "footer",
+            "bbox": {
+              "x": 333,
+              "y": 407,
+              "width": 85,
+              "height": 23
+            },
+            "visible": true,
+            "isInteractive": true,
+            "focusable": true,
+            "tabIndex": 0,
+            "disabled": false,
+            "ariaHidden": false,
+            "hasLabel": true,
+            "placeholder": null,
+            "required": false,
+            "requiredMarked": false,
+            "fontSizePx": 15.8,
+            "isLargeText": false,
+            "fgColor": "rgb(87, 83, 78)",
+            "bgColor": "rgb(250, 249, 247)",
+            "contrastRatio": 7.25,
+            "hoverOnlyText": null,
+            "looksDisabled": false
+          }
+        ],
+        "textStats": {
+          "wordCount": 34,
+          "sentenceCount": 3,
+          "fleschKincaidGrade": 6.2,
+          "avgWordLength": 4.6,
+          "hardWords": [
+            "lighting",
+            "textiles",
+            "tableware",
+            "account",
+            "shopping",
+            "storefront"
+          ],
+          "jargonTerms": []
+        },
+        "interactiveCount": 13,
+        "axeViolations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "wcagTags": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "nodes": [
+              {
+                "target": ".mt-6",
+                "html": "<p class=\"mt-6 text-xs text-[#a8a29e]\">Lumen &amp; Co — demo storefront under test (<!-- -->v1<!-- -->). Not a real shop.</p>"
+              }
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "wcagTags": [
+              "wcag2a",
+              "wcag244",
+              "wcag412"
+            ],
+            "nodes": [
+              {
+                "target": "a[href$=\"search\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/search\">"
+              },
+              {
+                "target": "a[href$=\"login\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/login\">"
+              },
+              {
+                "target": "a[href$=\"cart\"]",
+                "html": "<a class=\"grid h-9 w-9 place-items-center rounded-full text-[#57534e] hover:bg-[#f5f5f4]\" href=\"/demo/v1/cart\">"
+              }
+            ]
+          }
+        ],
+        "focusOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "focusTrapDetected": false,
+        "invisibleFocusIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "headingOutline": [
+          {
+            "level": 1,
+            "text": "Welcome to Lumen & Co"
+          }
+        ],
+        "hasErrorText": false,
+        "hasErrorSummary": false,
+        "errorTexts": [],
+        "duplicateLabelTargets": []
+      },
+      "action": {
+        "type": "done",
+        "elementIndex": null,
+        "targetLabel": "",
+        "rationale": "Goal screen reached."
+      },
+      "timing": {
+        "readMs": 11796,
+        "decideMs": 1173,
+        "actMs": 220,
+        "totalMs": 19677,
+        "fittsBits": 0,
+        "hickBits": 3.81,
+        "travelPx": 0,
+        "targetWidthPx": 0,
+        "effectiveWidthPx": 0
+      },
+      "cognition": {
+        "load": 13.2,
+        "capacity": 8,
+        "overloadBy": 5.2,
+        "confused": true,
+        "consecutiveConfusion": 2,
+        "patienceBefore": 92578,
+        "patienceAfter": 68966,
+        "patiencePct": 44,
+        "loadBreakdown": {
+          "elements": 3.4,
+          "textDensity": 0.6,
+          "readingGrade": 0,
+          "novelTerms": 1.3,
+          "branches": 6.2
+        }
+      },
+      "frictionEvents": [
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 6,
+          "selector": "header > div > div > a:nth-of-type(1)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 7,
+          "selector": "header > div > div > a:nth-of-type(2)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "missing-accessible-name",
+          "category": "accessibility",
+          "message": "A link has no accessible name. A screen reader announces only \"link\".",
+          "elementIndex": 8,
+          "selector": "header > div > div > a:nth-of-type(3)",
+          "measured": "(empty)",
+          "threshold": "non-empty name",
+          "unit": null,
+          "wcag": {
+            "criterion": "4.1.2 Name, Role, Value",
+            "level": "A"
+          },
+          "weight": 0.9,
+          "fixEffort": 0.05,
+          "fix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 1,
+          "selector": "header > div > nav > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Lighting\" is 60×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 2,
+          "selector": "header > div > nav > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Textiles\" is 57×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 3,
+          "selector": "header > div > nav > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Tableware\" is 77×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 4,
+          "selector": "header > div > nav > a:nth-of-type(4)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Help\" is 34×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 5,
+          "selector": "header > div > nav > a:nth-of-type(5)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Start shopping\" is 109×19px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 9,
+          "selector": "main > div > p:nth-of-type(2) > a",
+          "measured": 19,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.8,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 10,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 11,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "tiny-target",
+          "category": "accessibility",
+          "message": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": 23,
+          "threshold": 27,
+          "unit": "px",
+          "wcag": {
+            "criterion": "2.5.8 Target Size (Minimum)",
+            "level": "AA"
+          },
+          "weight": 0.55,
+          "fixEffort": 0.12,
+          "fix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb."
+        },
+        {
+          "rule": "invisible-focus",
+          "category": "accessibility",
+          "message": "13 focusable control(s) show no visible focus indicator when tabbed to.",
+          "elementIndex": null,
+          "selector": null,
+          "measured": 13,
+          "threshold": 0,
+          "unit": "controls",
+          "wcag": {
+            "criterion": "2.4.7 Focus Visible",
+            "level": "AA"
+          },
+          "weight": 0.68,
+          "fixEffort": 0.08,
+          "fix": "Apply a 2px outline with 3:1 contrast on :focus-visible. Without it a keyboard user cannot tell where they are on the page."
+        },
+        {
+          "rule": "vocabulary-above-cefr",
+          "category": "content",
+          "message": "6 words sit above B1: lighting, textiles, tableware, account, shopping.",
+          "elementIndex": null,
+          "selector": "body",
+          "measured": 6,
+          "threshold": 4,
+          "unit": "words",
+          "wcag": null,
+          "weight": 0.5,
+          "fixEffort": 0.2,
+          "fix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 10,
+          "selector": "footer > div > div > a:nth-of-type(1)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 11,
+          "selector": "footer > div > div > a:nth-of-type(2)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        },
+        {
+          "rule": "ambiguous-cta",
+          "category": "content",
+          "message": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk.",
+          "elementIndex": 12,
+          "selector": "footer > div > div > a:nth-of-type(3)",
+          "measured": "Learn more",
+          "threshold": "names the outcome",
+          "unit": null,
+          "wcag": null,
+          "weight": 0.52,
+          "fixEffort": 0.05,
+          "fix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\"."
+        }
+      ],
+      "thought": "Good. The confirmation says clearly what happened. (44% patience left)",
+      "feeling": "pleased",
+      "confidence": 0.95
+    }
+  ],
+  "findings": [
+    {
+      "id": "f_signup_form_missing-accessible-name_header",
+      "fingerprint": "signup|form|missing-accessible-name|header",
+      "rule": "missing-accessible-name",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Interactive control has no accessible name",
+      "explanation": "A link has no accessible name. A screen reader announces only \"link\". Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "high",
+      "severityScore": 0.708,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.92,
+        "fixEffortInv": 0.95,
+        "total": 0.708
+      },
+      "evidence": {
+        "selector": "header > div > div > a:nth-of-type(1)",
+        "measured": "(empty)",
+        "threshold": "non-empty name",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 1050,
+          "y": 18,
+          "width": 41,
+          "height": 41
+        }
+      },
+      "wcag": {
+        "criterion": "4.1.2 Name, Role, Value",
+        "level": "A"
+      },
+      "occurrences": 9,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_missing-accessible-name_form",
+      "fingerprint": "signup|form|missing-accessible-name|form",
+      "rule": "missing-accessible-name",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Interactive control has no accessible name",
+      "explanation": "A textbox has no accessible name. A screen reader announces only \"textbox\". Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "high",
+      "severityScore": 0.708,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.92,
+        "fixEffortInv": 0.95,
+        "total": 0.708
+      },
+      "evidence": {
+        "selector": "#email",
+        "measured": "(empty)",
+        "threshold": "non-empty name",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 388,
+          "y": 217,
+          "width": 504,
+          "height": 50
+        }
+      },
+      "wcag": {
+        "criterion": "4.1.2 Name, Role, Value",
+        "level": "A"
+      },
+      "occurrences": 6,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_missing-accessible-name_header",
+      "fingerprint": "signup|welcome|missing-accessible-name|header",
+      "rule": "missing-accessible-name",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Interactive control has no accessible name",
+      "explanation": "A link has no accessible name. A screen reader announces only \"link\". Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Add an aria-label describing the action, e.g. aria-label=\"Search products\". Icon-only controls carry no text node, so assistive technology has nothing to read.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "high",
+      "severityScore": 0.708,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.92,
+        "fixEffortInv": 0.95,
+        "total": 0.708
+      },
+      "evidence": {
+        "selector": "header > div > div > a:nth-of-type(1)",
+        "measured": "(empty)",
+        "threshold": "non-empty name",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": {
+          "x": 1050,
+          "y": 18,
+          "width": 41,
+          "height": 41
+        }
+      },
+      "wcag": {
+        "criterion": "4.1.2 Name, Role, Value",
+        "level": "A"
+      },
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_low-contrast_form",
+      "fingerprint": "signup|form|low-contrast|form",
+      "rule": "low-contrast",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Primary control fails contrast minimum",
+      "explanation": "\"Submit\" renders at 1.7:1 against its background. Chen Wei perceives roughly 1.70:1. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Darken the foreground or lighten the background until the ratio is at least 4.5:1. A body-size control at 1.7:1 is unreadable for low-vision users and in bright light.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "high",
+      "severityScore": 0.7,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.9,
+        "fixEffortInv": 0.9,
+        "total": 0.7
+      },
+      "evidence": {
+        "selector": "main > div > form > button",
+        "measured": 1.7,
+        "threshold": 4.5,
+        "unit": ":1",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 388,
+          "y": 352,
+          "width": 100,
+          "height": 50
+        }
+      },
+      "wcag": {
+        "criterion": "1.4.3 Contrast (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_tiny-target_main",
+      "fingerprint": "signup|welcome|tiny-target|main",
+      "rule": "tiny-target",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Tap target below the usable minimum",
+      "explanation": "\"Start shopping\" is 109×19px. Chen Wei needs about 27px to hit it reliably. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I am reading this again to be sure I understand."
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "high",
+      "severityScore": 0.68,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.78,
+        "fixEffortInv": 0.88,
+        "total": 0.68
+      },
+      "evidence": {
+        "selector": "main > div > p:nth-of-type(2) > a",
+        "measured": 19,
+        "threshold": 27,
+        "unit": "px",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": {
+          "x": 585,
+          "y": 303,
+          "width": 109,
+          "height": 19
+        }
+      },
+      "wcag": {
+        "criterion": "2.5.8 Target Size (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 1,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_placeholder-as-label_form",
+      "fingerprint": "signup|form|placeholder-as-label|form",
+      "rule": "placeholder-as-label",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Field labelled only by placeholder",
+      "explanation": "\"Email address\" is a placeholder, not a label. It disappears the moment typing starts. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Add a visible <label for=\"email\">. Users who are interrupted mid-form lose all context when placeholders vanish, and the field becomes unverifiable before submitting.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.677,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.78,
+        "fixEffortInv": 0.85,
+        "total": 0.677
+      },
+      "evidence": {
+        "selector": "#email",
+        "measured": "placeholder only",
+        "threshold": "persistent <label>",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 388,
+          "y": 217,
+          "width": 504,
+          "height": 50
+        }
+      },
+      "wcag": {
+        "criterion": "3.3.2 Labels or Instructions",
+        "level": "A"
+      },
+      "occurrences": 6,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_invisible-focus",
+      "fingerprint": "signup|welcome|invisible-focus",
+      "rule": "invisible-focus",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "No visible focus indicator",
+      "explanation": "13 focusable control(s) show no visible focus indicator when tabbed to. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Apply a 2px outline with 3:1 contrast on :focus-visible. Without it a keyboard user cannot tell where they are on the page.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "medium",
+      "severityScore": 0.669,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.68,
+        "fixEffortInv": 0.92,
+        "total": 0.669
+      },
+      "evidence": {
+        "selector": null,
+        "measured": 13,
+        "threshold": 0,
+        "unit": "controls",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": null
+      },
+      "wcag": {
+        "criterion": "2.4.7 Focus Visible",
+        "level": "AA"
+      },
+      "occurrences": 1,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_unmarked-required_form",
+      "fingerprint": "signup|form|unmarked-required|form",
+      "rule": "unmarked-required",
+      "category": "friction",
+      "provenance": "deterministic",
+      "title": "Required fields not marked",
+      "explanation": "2 required field(s) carry no visible required indicator. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Mark required fields in the label and state the rule before submission, not after it fails.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.668,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.67,
+        "fixEffortInv": 0.92,
+        "total": 0.668
+      },
+      "evidence": {
+        "selector": "#email",
+        "measured": 2,
+        "threshold": 0,
+        "unit": "fields",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 388,
+          "y": 217,
+          "width": 504,
+          "height": 50
+        }
+      },
+      "wcag": {
+        "criterion": "3.3.2 Labels or Instructions",
+        "level": "A"
+      },
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_tiny-target_header",
+      "fingerprint": "signup|form|tiny-target|header",
+      "rule": "tiny-target",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Tap target below the usable minimum",
+      "explanation": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I am reading this again to be sure I understand."
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.65,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.58,
+        "fixEffortInv": 0.88,
+        "total": 0.65
+      },
+      "evidence": {
+        "selector": "header > div > nav > a:nth-of-type(1)",
+        "measured": 23,
+        "threshold": 27,
+        "unit": "px",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 230,
+          "y": 27,
+          "width": 39,
+          "height": 23
+        }
+      },
+      "wcag": {
+        "criterion": "2.5.8 Target Size (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 15,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_tiny-target_footer",
+      "fingerprint": "signup|form|tiny-target|footer",
+      "rule": "tiny-target",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Tap target below the usable minimum",
+      "explanation": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I am reading this again to be sure I understand."
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.65,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.58,
+        "fixEffortInv": 0.88,
+        "total": 0.65
+      },
+      "evidence": {
+        "selector": "footer > div > div > a:nth-of-type(1)",
+        "measured": 23,
+        "threshold": 27,
+        "unit": "px",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 91,
+          "y": 483,
+          "width": 85,
+          "height": 23
+        }
+      },
+      "wcag": {
+        "criterion": "2.5.8 Target Size (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 9,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_tiny-target_header",
+      "fingerprint": "signup|welcome|tiny-target|header",
+      "rule": "tiny-target",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Tap target below the usable minimum",
+      "explanation": "\"Shop\" is 39×23px. Chen Wei needs about 27px to hit it reliably. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I am reading this again to be sure I understand."
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "medium",
+      "severityScore": 0.65,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.58,
+        "fixEffortInv": 0.88,
+        "total": 0.65
+      },
+      "evidence": {
+        "selector": "header > div > nav > a:nth-of-type(1)",
+        "measured": 23,
+        "threshold": 27,
+        "unit": "px",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": {
+          "x": 230,
+          "y": 27,
+          "width": 39,
+          "height": 23
+        }
+      },
+      "wcag": {
+        "criterion": "2.5.8 Target Size (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 5,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_tiny-target_footer",
+      "fingerprint": "signup|welcome|tiny-target|footer",
+      "rule": "tiny-target",
+      "category": "accessibility",
+      "provenance": "deterministic",
+      "title": "Tap target below the usable minimum",
+      "explanation": "\"Learn more\" is 85×23px. Chen Wei needs about 27px to hit it reliably. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Grow the hit area to at least 27×27px, or keep the visual size and add padding. Small targets cause repeated mis-taps for anyone with a tremor or using a thumb.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I am reading this again to be sure I understand."
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "medium",
+      "severityScore": 0.65,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.58,
+        "fixEffortInv": 0.88,
+        "total": 0.65
+      },
+      "evidence": {
+        "selector": "footer > div > div > a:nth-of-type(1)",
+        "measured": 23,
+        "threshold": 27,
+        "unit": "px",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": {
+          "x": 91,
+          "y": 407,
+          "width": 85,
+          "height": 23
+        }
+      },
+      "wcag": {
+        "criterion": "2.5.8 Target Size (Minimum)",
+        "level": "AA"
+      },
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_jargon-above-level",
+      "fingerprint": "signup|form|jargon-above-level",
+      "rule": "jargon-above-level",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Specialist jargon in user-facing copy",
+      "explanation": "Copy uses 3 specialist term(s): provision, credentials, submit. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Replace with everyday words — \"remit\" becomes \"pay\", \"provision\" becomes \"add\". Financial jargon makes people stop and verify they are not being charged twice.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.646,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.54,
+        "fixEffortInv": 0.9,
+        "total": 0.646
+      },
+      "evidence": {
+        "selector": "body",
+        "measured": "provision, credentials, submit",
+        "threshold": "plain language",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": null
+      },
+      "wcag": null,
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_ambiguous-cta_form",
+      "fingerprint": "signup|form|ambiguous-cta|form",
+      "rule": "ambiguous-cta",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Call to action does not state its outcome",
+      "explanation": "\"Submit\" does not say what happens next. On a payment flow that ambiguity reads as risk. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Name the outcome, e.g. \"Create my account\". Cautious users hesitate or re-read when a button could mean \"charge me now\".",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.642,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.48,
+        "fixEffortInv": 0.95,
+        "total": 0.642
+      },
+      "evidence": {
+        "selector": "main > div > form > button",
+        "measured": "Submit",
+        "threshold": "names the outcome",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 388,
+          "y": 352,
+          "width": 100,
+          "height": 50
+        }
+      },
+      "wcag": null,
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_ambiguous-cta_footer",
+      "fingerprint": "signup|form|ambiguous-cta|footer",
+      "rule": "ambiguous-cta",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Call to action does not state its outcome",
+      "explanation": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\".",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.642,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.48,
+        "fixEffortInv": 0.95,
+        "total": 0.642
+      },
+      "evidence": {
+        "selector": "footer > div > div > a:nth-of-type(1)",
+        "measured": "Learn more",
+        "threshold": "names the outcome",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": {
+          "x": 91,
+          "y": 483,
+          "width": 85,
+          "height": 23
+        }
+      },
+      "wcag": null,
+      "occurrences": 9,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_ambiguous-cta_footer",
+      "fingerprint": "signup|welcome|ambiguous-cta|footer",
+      "rule": "ambiguous-cta",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Call to action does not state its outcome",
+      "explanation": "\"Learn more\" does not say what happens next. On a payment flow that ambiguity reads as risk. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Name the outcome, e.g. \"Continue to payment\". Cautious users hesitate or re-read when a button could mean \"charge me now\".",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "medium",
+      "severityScore": 0.642,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.48,
+        "fixEffortInv": 0.95,
+        "total": 0.642
+      },
+      "evidence": {
+        "selector": "footer > div > div > a:nth-of-type(1)",
+        "measured": "Learn more",
+        "threshold": "names the outcome",
+        "unit": null,
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": {
+          "x": 91,
+          "y": 407,
+          "width": 85,
+          "height": 23
+        }
+      },
+      "wcag": null,
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_form_vocabulary-above-cefr",
+      "fingerprint": "signup|form|vocabulary-above-cefr",
+      "rule": "vocabulary-above-cefr",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Vocabulary above the reader level",
+      "explanation": "9 words sit above B1: lighting, textiles, tableware, account, provision. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 1,
+      "stageId": "form",
+      "severity": "medium",
+      "severityScore": 0.626,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.47,
+        "fixEffortInv": 0.8,
+        "total": 0.626
+      },
+      "evidence": {
+        "selector": "body",
+        "measured": 9,
+        "threshold": 4,
+        "unit": "words",
+        "screenshot": "/runs/v1__signup__chen/screens/step-1.png",
+        "bbox": null
+      },
+      "wcag": null,
+      "occurrences": 3,
+      "causedAbandonment": false
+    },
+    {
+      "id": "f_signup_welcome_vocabulary-above-cefr",
+      "fingerprint": "signup|welcome|vocabulary-above-cefr",
+      "rule": "vocabulary-above-cefr",
+      "category": "content",
+      "provenance": "deterministic",
+      "title": "Vocabulary above the reader level",
+      "explanation": "6 words sit above B1: lighting, textiles, tableware, account, shopping. Hit by Chen only, which makes it a targeted accessibility gap rather than a universal one.",
+      "suggestedFix": "Rewrite at CEFR B1. Non-native readers translate unfamiliar words mentally, which multiplies time on task and raises anxiety around payment.",
+      "personaIds": [
+        "chen"
+      ],
+      "personaQuotes": [
+        {
+          "personaId": "chen",
+          "quote": "I do not know this word. Does it mean I am paying now?"
+        }
+      ],
+      "journeyId": "signup",
+      "appVersion": "v1",
+      "firstStepN": 4,
+      "stageId": "welcome",
+      "severity": "medium",
+      "severityScore": 0.626,
+      "severityBreakdown": {
+        "journeyCriticality": 0.75,
+        "personaBreadth": 1,
+        "abandonmentImpact": 0,
+        "wcagWeight": 0.47,
+        "fixEffortInv": 0.8,
+        "total": 0.626
+      },
+      "evidence": {
+        "selector": "body",
+        "measured": 6,
+        "threshold": 4,
+        "unit": "words",
+        "screenshot": "/runs/v1__signup__chen/screens/step-4.png",
+        "bbox": null
+      },
+      "wcag": null,
+      "occurrences": 1,
+      "causedAbandonment": false
+    }
+  ],
+  "summary": {
+    "totalSteps": 4,
+    "optimalSteps": 3,
+    "stepOverhead": 33,
+    "totalEffortMs": 74196,
+    "patienceRemainingPct": 44,
+    "confusionEvents": 4,
+    "frictionCount": 25,
+    "a11yCount": 61,
+    "maxLoadRatio": 2.05
+  },
+  "engine": "heuristic"
+}
